@@ -1,0 +1,84 @@
+Claude Brain Frame v4 - Setup Instructions
+===========================================
+
+For Mac users with Claude Code already installed.
+
+STEP 1: Download this repository
+---------------------------------
+1. Open Terminal (Cmd+Space, type "Terminal")
+2. Navigate to where you want the files:
+   cd ~/Desktop
+
+3. Download the repository:
+   git clone https://github.com/kheery12/claude-brain-frame.git
+
+4. Go into the folder:
+   cd claude-brain-frame
+
+
+STEP 2: Run the setup script
+-----------------------------
+1. Make the setup script executable:
+   chmod +x setup.sh
+
+2. Run it:
+   ./setup.sh
+
+This will:
+- Create required directories
+- Set up the .claude folder structure
+- Verify all files are in place
+
+
+STEP 3: Start using it
+-----------------------
+1. Open Claude Code in this folder:
+   claude .
+
+2. Claude will automatically load CLAUDE.md and start using the framework
+
+3. Try these commands:
+   - "What skills are available?" (checks docs/skillsreference.md)
+   - "What's the current task?" (checks docs/Todo.md)
+   - "Show me the shortcuts" (reads docs/references.md)
+
+
+WHAT YOU GET
+------------
+- CLAUDE.md: Core rules (32 lines, ultra-efficient)
+- 9 pre-installed skills: API, design, testing, documents, meta-skill
+- docs/references.md: Quick shortcuts and patterns
+- docs/context.md: Session state tracking
+- docs/skillsreference.md: Skill registry
+- Benchmark tests showing 3x better performance vs vanilla Claude
+
+
+TROUBLESHOOTING
+---------------
+Problem: "Permission denied" when running setup.sh
+Solution: Run "chmod +x setup.sh" first
+
+Problem: Git not installed
+Solution: Install from https://git-scm.com/download/mac
+
+Problem: Claude Code not installed
+Solution: Install from https://github.com/anthropics/claude-code
+
+
+NEXT STEPS
+----------
+1. Read V4-SUMMARY.md to understand what changed from v3
+2. Check docs/references.md for quick patterns
+3. Run a test task to see the efficiency gains
+4. Customize docs/Todo.md with your own tasks
+
+
+SUPPORT
+-------
+Issues: Create a GitHub issue at the repository
+Documentation: See README.md and V4-SUMMARY.md
+Benchmarks: Run tests/dashboard-benchmark.sh
+
+
+Version: 4.0.0
+Last updated: March 2026
